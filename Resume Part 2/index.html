@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Alex Johnson</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="profile-section">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop" alt="Profile Picture" class="profile-img">
+                <div class="profile-info">
+                    <h1>Alex Johnson</h1>
+                    <p class="title">Software Engineer & Product Manager</p>
+                    <p class="location">📍 San Francisco, California</p>
+                </div>
+            </div>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab-btn active" data-tab="about">About</button>
+            <button class="tab-btn" data-tab="experience">Experience</button>
+            <button class="tab-btn" data-tab="education">Education</button>
+            <button class="tab-btn" data-tab="skills">Skills</button>
+            <button class="tab-btn" data-tab="projects">Projects</button>
+            <button class="tab-btn" data-tab="contact">Contact</button>
+        </nav>
+
+        <main>
+            <section id="about" class="tab-content active">
+                <h2>About Me</h2>
+                <p>I'm a passionate software engineer with over 7 years of experience in building scalable web applications and leading cross-functional teams. I specialize in full-stack development, cloud architecture, and product management. My goal is to create innovative solutions that make a positive impact on users' lives.</p>
+                <p>When I'm not coding, I enjoy hiking, reading tech blogs, and contributing to open-source projects. I'm always eager to learn new technologies and collaborate with talented teams.</p>
+            </section>
+
+            <section id="experience" class="tab-content">
+                <h2>Work Experience</h2>
+                
+                <div class="experience-item">
+                    <h3>Senior Software Engineer</h3>
+                    <p class="company">TechCorp Solutions</p>
+                    <p class="date">January 2021 - Present</p>
+                    <ul>
+                        <li>Led development of microservices architecture serving 2M+ daily active users</li>
+                        <li>Reduced application load time by 40% through optimization and caching strategies</li>
+                        <li>Mentored team of 5 junior developers and conducted code reviews</li>
+                        <li>Collaborated with product managers to define technical requirements</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <h3>Full Stack Developer</h3>
+                    <p class="company">Digital Innovations Inc.</p>
+                    <p class="date">March 2018 - December 2020</p>
+                    <ul>
+                        <li>Developed responsive web applications using React, Node.js, and PostgreSQL</li>
+                        <li>Implemented CI/CD pipelines reducing deployment time by 60%</li>
+                        <li>Built RESTful APIs handling 10K+ requests per minute</li>
+                        <li>Worked with agile methodologies in a fast-paced startup environment</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <h3>Software Developer</h3>
+                    <p class="company">StartupHub</p>
+                    <p class="date">June 2016 - February 2018</p>
+                    <ul>
+                        <li>Created and maintained multiple client-facing web applications</li>
+                        <li>Collaborated with designers to implement pixel-perfect UI components</li>
+                        <li>Optimized database queries improving performance by 35%</li>
+                        <li>Participated in all phases of software development lifecycle</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="education" class="tab-content">
+                <h2>Education</h2>
+                
+                <div class="education-item">
+                    <h3>Bachelor of Science in Computer Science</h3>
+                    <p class="school">University of California, Berkeley</p>
+                    <p class="date">2012 - 2016</p>
+                    <p>Graduated Magna Cum Laude with a focus on Software Engineering and Algorithms</p>
+                </div>
+
+                <div class="education-item">
+                    <h3>Certifications</h3>
+                    <ul>
+                        <li>AWS Certified Solutions Architect - Professional (2022)</li>
+                        <li>Google Cloud Professional Cloud Architect (2021)</li>
+                        <li>Certified Scrum Master (2020)</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="skills" class="tab-content">
+                <h2>Technical Skills</h2>
+                
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Programming Languages</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">Go</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>Frontend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Vue.js</span>
+                            <span class="skill-tag">Angular</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">SASS</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>Backend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Express</span>
+                            <span class="skill-tag">Django</span>
+                            <span class="skill-tag">Flask</span>
+                            <span class="skill-tag">GraphQL</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>Databases</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">Redis</span>
+                            <span class="skill-tag">MySQL</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>Cloud & DevOps</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">AWS</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">Kubernetes</span>
+                            <span class="skill-tag">CI/CD</span>
+                            <span class="skill-tag">Terraform</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>Tools & Others</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Jira</span>
+                            <span class="skill-tag">Agile</span>
+                            <span class="skill-tag">Scrum</span>
+                            <span class="skill-tag">Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="tab-content">
+                <h2>Notable Projects</h2>
+                
+                <div class="project-item">
+                    <h3>E-Commerce Platform</h3>
+                    <p class="project-tech">React, Node.js, MongoDB, Stripe API</p>
+                    <p>Built a full-stack e-commerce platform with real-time inventory management, payment processing, and admin dashboard. Handles 50K+ products and processes thousands of transactions monthly.</p>
+                </div>
+
+                <div class="project-item">
+                    <h3>Task Management SaaS</h3>
+                    <p class="project-tech">Vue.js, Python, PostgreSQL, AWS</p>
+                    <p>Developed a collaborative task management tool with real-time updates, team collaboration features, and analytics dashboard. Used by 500+ teams worldwide.</p>
+                </div>
+
+                <div class="project-item">
+                    <h3>API Gateway Service</h3>
+                    <p class="project-tech">Go, Kubernetes, Redis, Microservices</p>
+                    <p>Designed and implemented a high-performance API gateway handling 1M+ requests per day with sub-10ms latency. Includes rate limiting, authentication, and request routing.</p>
+                </div>
+            </section>
+
+            <section id="contact" class="tab-content">
+                <h2>Contact Information</h2>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">✉</div>
+                        <div class="contact-details">
+                            <strong>Email</strong>
+                            <a href="mailto:alex.johnson@email.com">alex.johnson@email.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <strong>Phone</strong>
+                            <a href="tel:+14155551234">+1 (415) 555-1234</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💼</div>
+                        <div class="contact-details">
+                            <strong>LinkedIn</strong>
+                            <a href="https://linkedin.com/in/alexjohnson" target="_blank">linkedin.com/in/alexjohnson</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💻</div>
+                        <div class="contact-details">
+                            <strong>GitHub</strong>
+                            <a href="https://github.com/alexjohnson" target="_blank">github.com/alexjohnson</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🌐</div>
+                        <div class="contact-details">
+                            <strong>Portfolio</strong>
+                            <a href="https://alexjohnson.dev" target="_blank">alexjohnson.dev</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
